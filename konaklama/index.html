@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M.E | Profesyonel Teknoloji Etkinlikleri</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">M.E</div>
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home" class="active">Anasayfa</a></li>
+      <li><a href="#events">Etkinlikler</a></li>
+      <li><a href="#calendar">Takvim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Teknoloji Etkinlikleri Platformu</h1>
+  <p>50+ etkinliği keşfedin, arayın ve takvimle takip edin.</p>
+</section>
+
+<section class="search-filter">
+  <input type="text" id="searchInput" placeholder="Etkinlik ara...">
+  <div class="categories">
+    <button class="category-btn active" data-category="Hepsi">Hepsi</button>
+    <button class="category-btn" data-category="Hackathon">Hackathon</button>
+    <button class="category-btn" data-category="Oyun">Oyun</button>
+    <button class="category-btn" data-category="Girişim">Girişim</button>
+    <button class="category-btn" data-category="Yapay Zeka">Yapay Zeka</button>
+    <button class="category-btn" data-category="Genel">Genel</button>
+  </div>
+</section>
+
+<section id="events" class="section">
+  <h2>Etkinlikler</h2>
+  <div class="cards" id="cardsContainer"></div>
+</section>
+
+<section id="calendar" class="section">
+  <h2>Yaklaşan Etkinlikler Takvimi</h2>
+  <table class="calendar" id="calendarTable">
+    <tr><th>Etkinlik</th><th>Tarih</th><th>Takım</th></tr>
+  </table>
+</section>
+
+<div id="eventPopup" class="popup hidden">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3 id="popupTitle"></h3>
+    <p><strong>Tarih:</strong> <span id="popupDate"></span></p>
+    <p><strong>Katılım:</strong> <span id="popupTeam"></span></p>
+    <p id="popupDetail"></p>
+    <a id="popupLink" href="#" target="_blank" class="btn">Katıl</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Ahmet Metehan Erkan | Teknoloji Etkinlikleri Platformu</p>
+</footer>
+
+</body>
+</html>
