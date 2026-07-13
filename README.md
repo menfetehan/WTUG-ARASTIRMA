@@ -1,2 +1,2 @@
 # WTUG-ARASTIRMA
-araştırma ödevi web sitesi halı 2025 ocaktan aralığa kadar
+araştırma ödevi web sitesi 2025 ocaktan aralığa kadar
